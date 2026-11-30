@@ -48,6 +48,9 @@
   --card-gap: 1.0625rem;                                           /* 17 – bild till titel */
   --card-ratio: 411 / 308;
 
+  /* Contact: innehållsradens höjd enligt Figma (sektionen blir 87 → 239 px hög) */
+  --contact-row: clamp(2.4375rem, 1.9093rem + 2.2535vw, 3.9375rem); /* 39 → 63 */
+
   /* Navigation */
   --nav-height:         clamp(4rem, 1.5352rem + 10.5164vw, 11rem);    /* 64 → 176 */
   --nav-height-open:    22.1875rem;                                   /* 355 (mobil, öppen) */

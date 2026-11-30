@@ -77,7 +77,7 @@ Varje steg avslutas med en commit.
 - [x] **5. Avdelare + About** – streckad avdelare och textsektionen.
 - [x] **6. Case** – rutnät med 4 kort (2 på mobil), streckad ram, hover-läge.
 - [x] **7. Competences** – Tools och Education (kortare texter på mobil).
-- [ ] **8. Contact** – rivet vitt papper, e-post och LinkedIn.
+- [x] **8. Contact** – rivet vitt papper, e-post och LinkedIn.
 - [ ] **9. Finjustering** – jämför mot Figma på 375, 768, 1024, 1440 och 1920px, tillgänglighet (fokus, kontrast, alt-texter), HTML/CSS-validering.
 
 ## Öppna frågor (tas när vi kommer dit)

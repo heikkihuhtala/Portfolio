@@ -347,3 +347,61 @@ main > .section {
     grid-row: 1;
   }
 }
+
+/* ==========================================================================
+   Contact
+   Figma: "Contact" – vitt rivet papper (samma bild som i navigationen, vänd 180°)
+   ========================================================================== */
+
+.contact {
+  position: relative;
+  isolation: isolate;
+}
+
+/*
+  Pappret ligger i en pseudo-yta som täcker sektionen och vrids 180°.
+  Storlek och position är omräknade från Figmas bildruta:
+  mobil  – vänster -50.16 %, topp -14.25 %, bredd 202.16 %, höjd 114.5 %
+  desktop – vänster -14.25 %, topp -14.01 %, bredd 129.35 %, höjd 114.17 %
+*/
+.contact::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image: url("../images/paper-white.png");
+  background-repeat: no-repeat;
+  background-size: 202.16% 114.5%;
+  background-position: 50.9% 1.724%;
+  transform: rotate(180deg);
+  pointer-events: none;
+}
+
+.contact .grid {
+  grid-template-rows: var(--contact-row);
+}
+
+/* Mobil: e-post och LinkedIn i kolumn 3–4 */
+.contact__list {
+  grid-column: 3 / span 2;
+  display: flex;
+  flex-direction: column;
+  gap: var(--grid-gap); /* 8 → 16 */
+  white-space: nowrap;
+}
+
+.contact__list a:hover {
+  color: var(--color-text-secondary);
+}
+
+/* Desktop: kolumn 5–8 */
+@media (min-width: 48em) {
+  .contact::before {
+    background-size: 129.35% 114.17%;
+    background-position: 51.448% 1.129%;
+  }
+
+  .contact__list {
+    grid-column: 5 / span 4;
+  }
+}
