@@ -29,7 +29,17 @@ Startsidan byggs i ren HTML + CSS utifrån Figma-filen
 | Link S | Space Grotesk 700, 20px |
 | Grid | 12 kolumner, marginal 88px, gap 16px |
 
-Mobilvärden hämtas ur mobilramen i steg 1.
+Mobil (375px): Heading 40, Subheading 20, H3 16, Body 16, Link S 16. Grid 6 kolumner,
+marginal 16px, gap 8px. Alla storlekar skalar flytande mellan 375 och 1440 (`clamp()`
+i `css/tokens.css`).
+
+## Köra lokalt
+
+```bash
+python3 -m http.server 5173
+```
+
+Öppna sedan http://127.0.0.1:5173.
 
 ## Filstruktur
 
@@ -48,7 +58,7 @@ images/          – texturer, rivna papperskanter, case-bilder
 Varje steg avslutas med en commit.
 
 - [x] **0. Uppstart** – git-repo, plan, mappstruktur, `.gitignore`.
-- [ ] **1. Grund** – reset, designtokens (desktop + mobil), typsnitt, grundtypografi, HTML-skelett med semantiska sektioner (`header`, `main`, `section`, `footer`).
+- [x] **1. Grund** – reset, designtokens (desktop + mobil), typsnitt, grundtypografi, HTML-skelett med semantiska sektioner (`header`, `main`, `section`, `footer`).
 - [ ] **2. Bilder** – exportera från Figma: kraftpappersbakgrund, vit pappersbakgrund, rivna kanter (topp och botten), case-bilder. Optimera storlek.
 - [ ] **3. Navigation** – "Portfolio" + About/Case/Contact på desktop, "Menu" med öppen/stängd meny på mobil (CSS-only), hover-läge för länkar.
 - [ ] **4. Hero** – "Digital designer based in Gothenburg" på rivet kraftpapper.

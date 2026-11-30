@@ -1,0 +1,69 @@
+/* Grundtypografi och layout */
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  font-weight: 400;
+  line-height: var(--leading-body);
+}
+
+h1 {
+  font-family: var(--font-heading);
+  font-size: var(--text-heading);
+  font-weight: 400;
+  line-height: var(--leading-heading);
+}
+
+h2 {
+  font-size: var(--text-subheading);
+  font-weight: 700;
+  line-height: var(--leading-body);
+}
+
+h3 {
+  font-size: var(--text-h3);
+  font-weight: 500;
+  line-height: var(--leading-body);
+}
+
+/* Layout-grid: 6 kolumner på mobil, 12 på desktop */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(var(--grid-columns), minmax(0, 1fr));
+  column-gap: var(--grid-gap);
+  max-width: var(--grid-max-width);
+  margin-inline: auto;
+  padding-inline: var(--grid-margin);
+}
+
+/* Standard: barn tar hela bredden. Sektionerna placerar sina element själva. */
+.grid > * {
+  grid-column: 1 / -1;
+}
+
+/* Tydlig fokusmarkering för tangentbordsanvändare */
+:focus-visible {
+  outline: 2px solid var(--color-text-primary);
+  outline-offset: 4px;
+}
+
+/* Göm visuellt men behåll för skärmläsare */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}

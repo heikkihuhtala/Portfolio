@@ -1,0 +1,53 @@
+/*
+  Designtokens från Figma.
+
+  Storlekar skalar flytande mellan mobilramen (375px) och desktopramen (1440px):
+  clamp(mobilvärde, flytande, desktopvärde). Vid exakt 375px och 1440px blir
+  värdena identiska med Figma.
+*/
+
+:root {
+  /* Färger */
+  --color-text-primary: #262626;
+  --color-text-secondary: #525252;
+  --color-text-heading: rgba(38, 38, 38, 0.9);
+  --color-border-secondary: #525252;
+  --color-background: #ffffff;
+
+  /* Typsnitt */
+  --font-heading: "Tanker", "Impact", "Arial Narrow", sans-serif;
+  --font-body: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+
+  /* Textstorlekar                         375px                              1440px */
+  --text-heading:    clamp(2.5rem,  1.6197rem + 3.7559vw, 5rem);     /* 40 → 80 */
+  --text-subheading: clamp(1.25rem, 0.8979rem + 1.5023vw, 2.25rem);  /* 20 → 36 */
+  --text-h3:         clamp(1rem,    0.8239rem + 0.7512vw, 1.5rem);   /* 16 → 24 */
+  --text-body:       clamp(1rem,    0.9120rem + 0.3756vw, 1.25rem);  /* 16 → 20 */
+  --text-link-sm:    clamp(1rem,    0.9120rem + 0.3756vw, 1.25rem);  /* 16 → 20 */
+
+  /* Radavstånd */
+  --leading-heading: 1.2;
+  --leading-body: normal;
+  --leading-link: 1;
+
+  /* Grid */
+  --grid-columns: 6;
+  --grid-margin: clamp(1rem,   -0.5845rem + 6.7606vw, 5.5rem);   /* 16 → 88 */
+  --grid-gap:    clamp(0.5rem,  0.3239rem + 0.7512vw, 1rem);     /*  8 → 16 */
+  --grid-max-width: 90rem;                                        /* 1440 */
+
+  /* Sektionsavstånd */
+  --section-padding-y: clamp(1.5rem, 0.0915rem + 6.0094vw, 5.5rem); /* 24 → 88 */
+  --hero-padding-top:  clamp(4.5rem, 2.5634rem + 8.2629vw, 10rem);  /* 72 → 160 */
+  --hero-padding-bottom: clamp(1rem, -0.5845rem + 6.7606vw, 5.5rem); /* 16 → 88 */
+
+  /* Avdelare */
+  --divider-height: 2rem; /* 32 */
+}
+
+/* Desktop: 12 kolumner från 768px */
+@media (min-width: 48em) {
+  :root {
+    --grid-columns: 12;
+  }
+}
