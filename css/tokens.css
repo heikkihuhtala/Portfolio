@@ -41,8 +41,8 @@
 
   /* Sektionsavstånd */
   --section-padding-y: clamp(1.5rem, 0.0915rem + 6.0094vw, 5.5rem); /* 24 → 88 */
-  /* 72 → 192 (desktop: 32px dold avdelare under navigationen + 160px) */
-  --hero-padding-top:  clamp(4.5rem, 1.8592rem + 11.2676vw, 12rem);
+  /* 80 → 192 (desktop: 32px dold avdelare under navigationen + 160px) */
+  --hero-padding-top:  clamp(5rem, 2.5352rem + 10.5164vw, 12rem);
   --hero-padding-bottom: clamp(1rem, -0.5845rem + 6.7606vw, 5.5rem); /* 16 → 88 */
 
   /* Case */
@@ -57,7 +57,7 @@
   --nav-height:         clamp(4rem, 1.5352rem + 10.5164vw, 11rem);    /* 64 → 176 */
   --nav-height-open:    22.1875rem;                                   /* 355 (mobil, öppen) */
   --nav-padding-bottom: clamp(2rem, 1.4278rem + 2.4413vw, 3.625rem);  /* 32 → 58 */
-  --nav-shadow: drop-shadow(0 4px 4px rgba(0, 0, 0, 0.25));
+  --nav-shadow: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.25)); /* mobil och desktop */
 
   /* Avdelare: 32px hög yta med streckad linje (6px streck, 6px mellanrum) */
   --divider-height: 2rem;  /* 32 */

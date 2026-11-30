@@ -10,7 +10,7 @@ Startsidan byggs i ren HTML + CSS utifrån Figma-filen
 |---|---|
 | Omfattning | Bara startsidan. Navigationen länkar till sektioner (`#about`, `#case`, `#contact`). Undersidor byggs när de är designade. |
 | JavaScript | Ingen. Mobilmenyn byggs med `:target` (CSS-only): "Menu" länkar till `#menu`, och menyn stängs automatiskt när man klickar på en menylänk eller "Close". |
-| Mobilinnehåll | Exakt som mobil-designen: 2 case-kort och kortare texter på mobil. |
+| Mobilinnehåll | Exakt som mobil-designen: 2 case-kort på mobil. Competences har samma texter på mobil och desktop (uppdaterat i Figma). |
 | Git | Lokalt repo, commit efter varje steg. |
 | Brytpunkt | Mobil-layout under 768px, desktop-layout från 768px. Mellan 375 och 1440 skalar layouten flytande; över 1440 centreras innehållet. |
 | Typsnitt | **Tanker** (rubrik, från Fontshare) och **Space Grotesk** (övrigt, från Google Fonts). |
@@ -76,12 +76,12 @@ Varje steg avslutas med en commit.
 - [x] **4. Hero** – "Digital designer based in Gothenburg" på rivet kraftpapper.
 - [x] **5. Avdelare + About** – streckad avdelare och textsektionen.
 - [x] **6. Case** – rutnät med 4 kort (2 på mobil), streckad ram, hover-läge.
-- [x] **7. Competences** – Tools och Education (kortare texter på mobil).
+- [x] **7. Competences** – Tools och Education.
 - [x] **8. Contact** – rivet vitt papper, e-post och LinkedIn.
 - [x] **9. Finjustering** – jämför mot Figma på 375, 768, 1024, 1440 och 1920px, tillgänglighet (fokus, kontrast, alt-texter), HTML/CSS-validering.
 
   - Radhöjder exakt som Figma (20/26/31/46px) – sidan är 2279px hög på desktop
-    (Figma 2279,5) och 1559px på mobil (Figma 1559,1).
+    (Figma 2279,5) och 1539px på mobil (Figma 1539,1).
   - Hero-rubriken har maxbredd i `em`, så radbrytningen blir samma som i Figma i
     alla bredder (desktop: efter "Designer", mobil: efter "Based").
   - Ingen sidledsscroll i 375, 767, 768, 1024, 1440 eller 1920px.

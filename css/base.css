@@ -98,13 +98,6 @@ h3 {
   border: 0;
 }
 
-/* Visas bara från 768px (desktop-layout) */
-@media (max-width: 47.99em) {
-  .desktop-only {
-    display: none;
-  }
-}
-
 @media (prefers-reduced-motion: no-preference) {
   html {
     scroll-behavior: smooth;

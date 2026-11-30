@@ -11,13 +11,14 @@
   height: var(--nav-height);
 }
 
-/* Rivet vitt papper som bakgrund */
+/* Rivet vitt papper som bakgrund. Skuggan följer den rivna kanten (drop-shadow). */
 .site-header::before {
   content: "";
   position: absolute;
   inset: 0;
   z-index: -1;
   background: url("../images/paper-white.png") center / cover no-repeat;
+  filter: var(--nav-shadow);
   pointer-events: none;
 }
 
@@ -104,7 +105,6 @@
     width: auto;
     height: auto;
     background-size: cover;
-    filter: var(--nav-shadow);
   }
 
   .nav,
@@ -338,13 +338,13 @@ main > .section {
   }
 }
 
-/* Figma har en tom rad sist i Education-listan; den ger samma höjd här */
-.competences__list--spacer::after {
-  content: "\200B";
-}
-
 /* Desktop: Tools i kolumn 5–8, Education i kolumn 9–12, på rubrikens rad */
 @media (min-width: 48em) {
+  /* Figma har en tom rad sist i Education-listan på desktop; den ger samma höjd här */
+  .competences__list--spacer::after {
+    content: "\200B";
+  }
+
   .competences__group--tools {
     grid-column: 5 / span 4;
     grid-row: 1;
