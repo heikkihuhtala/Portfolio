@@ -147,3 +147,16 @@ footer[id] {
   padding-top: var(--hero-padding-top);
   padding-bottom: var(--hero-padding-bottom);
 }
+
+/* Mobil: hela bredden (6 av 6 kolumner) */
+.hero__title {
+  grid-column: 1 / -1;
+}
+
+/* Desktop: 6 av 12 kolumner, 90 % opacitet på texten (som på startsidan i Figma) */
+@media (min-width: 48em) {
+  .hero__title {
+    grid-column: 1 / span 6;
+    color: var(--color-text-heading);
+  }
+}
