@@ -49,13 +49,23 @@
   --nav-padding-bottom: clamp(2rem, 1.4278rem + 2.4413vw, 3.625rem);  /* 32 → 58 */
   --nav-shadow: drop-shadow(0 4px 4px rgba(0, 0, 0, 0.25));
 
-  /* Avdelare */
-  --divider-height: 2rem; /* 32 */
+  /* Avdelare: 32px hög yta med streckad linje (6px streck, 6px mellanrum) */
+  --divider-height: 2rem;  /* 32 */
+  --divider-stroke: 1px;   /* mobil 1px, desktop 2px */
+  --divider-offset: 15px;  /* linjens överkant: centrerad på y=15,5 (mobil) / y=15 (desktop) */
+  --divider-line: repeating-linear-gradient(
+    to right,
+    var(--color-border-secondary) 0 3px,
+    transparent 3px 9px,
+    var(--color-border-secondary) 9px 12px
+  );
 }
 
 /* Desktop: 12 kolumner från 768px */
 @media (min-width: 48em) {
   :root {
     --grid-columns: 12;
+    --divider-stroke: 2px;
+    --divider-offset: 14px;
   }
 }

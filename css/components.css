@@ -160,3 +160,54 @@ footer[id] {
     color: var(--color-text-heading);
   }
 }
+
+/* ==========================================================================
+   Sektioner och avdelare
+   Figma: "Text section", "Divider"
+   ========================================================================== */
+
+.section {
+  padding-block: var(--section-padding-y);
+}
+
+/* Varje sektion i main inleds med en streckad avdelare (32px hög yta) */
+main > .section {
+  padding-top: calc(var(--divider-height) + var(--section-padding-y));
+  background-image: var(--divider-line);
+  background-repeat: no-repeat;
+  background-size: 100% var(--divider-stroke);
+  background-position: 0 var(--divider-offset);
+}
+
+.section .grid {
+  row-gap: var(--grid-gap);
+}
+
+/* Mobil: rubriken i kolumn 1–2 på en rad */
+.section__title {
+  grid-column: 1 / span 2;
+  justify-self: start;
+  white-space: nowrap;
+}
+
+@media (min-width: 48em) {
+  .section__title {
+    grid-column: 1 / span 3;
+    justify-self: stretch;
+    white-space: normal;
+  }
+}
+
+/* ==========================================================================
+   About
+   ========================================================================== */
+
+.about__text {
+  grid-column: 3 / span 4;
+}
+
+@media (min-width: 48em) {
+  .about__text {
+    grid-column: 5 / span 8;
+  }
+}

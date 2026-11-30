@@ -74,7 +74,7 @@ Varje steg avslutas med en commit.
   längd i alla skärmbredder.
 - [x] **3. Navigation** – "Portfolio" + About/Case/Contact på desktop, "Menu" med öppen/stängd meny på mobil (CSS-only), hover-läge för länkar.
 - [x] **4. Hero** – "Digital designer based in Gothenburg" på rivet kraftpapper.
-- [ ] **5. Avdelare + About** – streckad avdelare och textsektionen.
+- [x] **5. Avdelare + About** – streckad avdelare och textsektionen.
 - [ ] **6. Case** – rutnät med 4 kort (2 på mobil), streckad ram, hover-läge.
 - [ ] **7. Competences** – Tools och Education (kortare texter på mobil).
 - [ ] **8. Contact** – rivet vitt papper, e-post och LinkedIn.
