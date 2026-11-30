@@ -1,0 +1,149 @@
+/* ==========================================================================
+   Navigation
+   Figma: komponenten "Navigation" (Desktop / Mobile / Mobile öppen)
+   ========================================================================== */
+
+/* Headern ligger fast överst och svävar över innehållet, som i Figma */
+.site-header {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 10;
+  height: var(--nav-height);
+}
+
+/* Rivet vitt papper som bakgrund */
+.site-header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url("../images/paper-white.png") center / cover no-repeat;
+  pointer-events: none;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  row-gap: 2.625rem; /* 42 – mellan rubrikraden och länkarna i öppen meny */
+  max-width: var(--grid-max-width);
+  margin-inline: auto;
+  padding: var(--grid-margin) var(--grid-margin) 0;
+}
+
+.nav__links {
+  line-height: var(--leading-link);
+}
+
+/* Länk S */
+.nav__link {
+  font-size: var(--text-link-sm);
+  font-weight: 700;
+  line-height: var(--leading-link);
+  color: var(--color-text-primary);
+}
+
+.nav__link:hover {
+  color: var(--color-text-secondary);
+}
+
+/* --- Mobil: stängd meny --- */
+
+.nav__links,
+.nav__toggle--close {
+  display: none;
+}
+
+/* --- Mobil: öppen meny (headern är :target) --- */
+
+.site-header:target {
+  height: var(--nav-height-open);
+}
+
+.site-header:target::before {
+  /* Pappret sträcks på höjden så att den rivna kanten blir lång, som i Figma */
+  inset: -0.13% auto auto -0.12%;
+  width: 100%;
+  height: 112.12%;
+  background-size: 100% 100%;
+}
+
+.site-header:target .nav__toggle--open {
+  display: none;
+}
+
+.site-header:target .nav__toggle--close {
+  display: block;
+}
+
+.site-header:target .nav__links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem; /* 8 */
+  width: 100%;
+}
+
+/* Länk L */
+.site-header:target .nav__links .nav__link {
+  font-size: var(--text-link-lg);
+  font-weight: 400;
+}
+
+/* --- Desktop --- */
+
+@media (min-width: 48em) {
+  .site-header,
+  .site-header:target {
+    height: var(--nav-height);
+  }
+
+  .site-header::before,
+  .site-header:target::before {
+    inset: 0;
+    width: auto;
+    height: auto;
+    background-size: cover;
+    filter: var(--nav-shadow);
+  }
+
+  .nav,
+  .site-header:target .nav {
+    align-items: center;
+    height: 100%;
+    padding: 0 var(--grid-margin) var(--nav-padding-bottom);
+  }
+
+  .nav__toggle,
+  .site-header:target .nav__toggle {
+    display: none;
+  }
+
+  .nav__links,
+  .site-header:target .nav__links {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem; /* 16 */
+    width: auto;
+  }
+
+  .site-header:target .nav__links .nav__link {
+    font-size: var(--text-link-sm);
+    font-weight: 700;
+  }
+}
+
+/* Sektioner hamnar under den fasta headern när man klickar i menyn */
+section[id],
+footer[id] {
+  scroll-margin-top: var(--nav-height);
+}
+
+/* ==========================================================================
+   Hero
+   ========================================================================== */
+
+.hero {
+  padding-top: var(--hero-padding-top);
+  padding-bottom: var(--hero-padding-bottom);
+}

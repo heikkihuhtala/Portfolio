@@ -16,15 +16,23 @@
     <link rel="stylesheet" href="css/reset.css">
     <link rel="stylesheet" href="css/tokens.css">
     <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
   </head>
   <body>
-    <header class="site-header">
-      <nav class="nav grid" aria-label="Main">
-        <a class="nav__logo" href="#top">Portfolio</a>
+    <!--
+      Mobilmenyn öppnas utan JavaScript med :target.
+      "Menu" länkar till #menu (headern) som då blir :target och visar länkarna.
+      "Close" och menylänkarna byter mål, så menyn stängs automatiskt.
+    -->
+    <header class="site-header" id="menu">
+      <nav class="nav" aria-label="Main">
+        <a class="nav__link nav__logo" href="#top">Portfolio</a>
+        <a class="nav__link nav__toggle nav__toggle--open" href="#menu">Menu</a>
+        <a class="nav__link nav__toggle nav__toggle--close" href="#close">Close</a>
         <ul class="nav__links">
-          <li><a href="#about">About</a></li>
-          <li><a href="#case">Case</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a class="nav__link" href="#about">About</a></li>
+          <li><a class="nav__link" href="#case">Case</a></li>
+          <li><a class="nav__link" href="#contact">Contact</a></li>
         </ul>
       </nav>
     </header>

@@ -9,7 +9,7 @@ Startsidan byggs i ren HTML + CSS utifrån Figma-filen
 | Fråga | Beslut |
 |---|---|
 | Omfattning | Bara startsidan. Navigationen länkar till sektioner (`#about`, `#case`, `#contact`). Undersidor byggs när de är designade. |
-| JavaScript | Ingen. Mobilmenyn byggs med ett dolt `checkbox` + `label` (CSS-only). |
+| JavaScript | Ingen. Mobilmenyn byggs med `:target` (CSS-only): "Menu" länkar till `#menu`, och menyn stängs automatiskt när man klickar på en menylänk eller "Close". |
 | Mobilinnehåll | Exakt som mobil-designen: 2 case-kort och kortare texter på mobil. |
 | Git | Lokalt repo, commit efter varje steg. |
 | Brytpunkt | Mobil-layout under 768px, desktop-layout från 768px. Mellan 375 och 1440 skalar layouten flytande; över 1440 centreras innehållet. |
@@ -72,7 +72,7 @@ Varje steg avslutas med en commit.
   De streckade avdelarna är SVG:er i Figma (streck 6px, mellanrum 6px, linje 2px på
   desktop och 1px på mobil). De ritas med CSS i steg 5 så att strecken behåller sin
   längd i alla skärmbredder.
-- [ ] **3. Navigation** – "Portfolio" + About/Case/Contact på desktop, "Menu" med öppen/stängd meny på mobil (CSS-only), hover-läge för länkar.
+- [x] **3. Navigation** – "Portfolio" + About/Case/Contact på desktop, "Menu" med öppen/stängd meny på mobil (CSS-only), hover-läge för länkar.
 - [ ] **4. Hero** – "Digital designer based in Gothenburg" på rivet kraftpapper.
 - [ ] **5. Avdelare + About** – streckad avdelare och textsektionen.
 - [ ] **6. Case** – rutnät med 4 kort (2 på mobil), streckad ram, hover-läge.
