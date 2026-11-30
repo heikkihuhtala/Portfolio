@@ -75,7 +75,7 @@ Varje steg avslutas med en commit.
 - [x] **3. Navigation** – "Portfolio" + About/Case/Contact på desktop, "Menu" med öppen/stängd meny på mobil (CSS-only), hover-läge för länkar.
 - [x] **4. Hero** – "Digital designer based in Gothenburg" på rivet kraftpapper.
 - [x] **5. Avdelare + About** – streckad avdelare och textsektionen.
-- [ ] **6. Case** – rutnät med 4 kort (2 på mobil), streckad ram, hover-läge.
+- [x] **6. Case** – rutnät med 4 kort (2 på mobil), streckad ram, hover-läge.
 - [ ] **7. Competences** – Tools och Education (kortare texter på mobil).
 - [ ] **8. Contact** – rivet vitt papper, e-post och LinkedIn.
 - [ ] **9. Finjustering** – jämför mot Figma på 375, 768, 1024, 1440 och 1920px, tillgänglighet (fokus, kontrast, alt-texter), HTML/CSS-validering.

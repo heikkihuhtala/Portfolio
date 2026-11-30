@@ -43,6 +43,11 @@
   --hero-padding-top:  clamp(4.5rem, 1.8592rem + 11.2676vw, 12rem);
   --hero-padding-bottom: clamp(1rem, -0.5845rem + 6.7606vw, 5.5rem); /* 16 → 88 */
 
+  /* Case */
+  --case-row-gap: clamp(0.5rem, 0.1479rem + 1.5023vw, 1.5rem);    /* 8 → 24 */
+  --card-gap: 1.0625rem;                                           /* 17 – bild till titel */
+  --card-ratio: 411 / 308;
+
   /* Navigation */
   --nav-height:         clamp(4rem, 1.5352rem + 10.5164vw, 11rem);    /* 64 → 176 */
   --nav-height-open:    22.1875rem;                                   /* 355 (mobil, öppen) */
