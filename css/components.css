@@ -148,15 +148,23 @@ footer[id] {
   padding-bottom: var(--hero-padding-bottom);
 }
 
-/* Mobil: hela bredden (6 av 6 kolumner) */
+/*
+  Mobil: hela bredden. 8.575em = 343px vid 375px (6 av 6 kolumner), så raden
+  bryts efter "Based" i alla mobilbredder, som i Figma.
+*/
 .hero__title {
   grid-column: 1 / -1;
+  max-width: 8.575em;
 }
 
-/* Desktop: 6 av 12 kolumner, 90 % opacitet på texten (som på startsidan i Figma) */
+/*
+  Desktop: 90 % opacitet på texten (som på startsidan i Figma).
+  Bredden 7.8em = 624px vid 1440px, alltså exakt 6 av 12 kolumner. Eftersom den
+  skalar med textstorleken bryts raden efter "Designer" i alla desktopbredder.
+*/
 @media (min-width: 48em) {
   .hero__title {
-    grid-column: 1 / span 6;
+    max-width: 7.8em;
     color: var(--color-text-heading);
   }
 }

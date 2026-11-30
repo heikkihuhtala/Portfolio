@@ -78,9 +78,19 @@ Varje steg avslutas med en commit.
 - [x] **6. Case** – rutnät med 4 kort (2 på mobil), streckad ram, hover-läge.
 - [x] **7. Competences** – Tools och Education (kortare texter på mobil).
 - [x] **8. Contact** – rivet vitt papper, e-post och LinkedIn.
-- [ ] **9. Finjustering** – jämför mot Figma på 375, 768, 1024, 1440 och 1920px, tillgänglighet (fokus, kontrast, alt-texter), HTML/CSS-validering.
+- [x] **9. Finjustering** – jämför mot Figma på 375, 768, 1024, 1440 och 1920px, tillgänglighet (fokus, kontrast, alt-texter), HTML/CSS-validering.
+
+  - Radhöjder exakt som Figma (20/26/31/46px) – sidan är 2279px hög på desktop
+    (Figma 2279,5) och 1559px på mobil (Figma 1559,1).
+  - Hero-rubriken har maxbredd i `em`, så radbrytningen blir samma som i Figma i
+    alla bredder (desktop: efter "Designer", mobil: efter "Based").
+  - Ingen sidledsscroll i 375, 767, 768, 1024, 1440 eller 1920px.
+  - Kontrast (WCAG AA): text på kraftpapper 5,5:1, rubrik 4,7:1, grå hover-färg
+    på vitt papper 4,8:1.
+  - "Skip to content"-länk och tydlig fokusmarkering.
 
 ## Öppna frågor (tas när vi kommer dit)
 
 - Riktig e-postadress och LinkedIn-länk (Figma har platshållare).
 - Riktiga projekttitlar och vart case-korten ska länka.
+- WebP-bilder (kräver t.ex. `brew install webp`) för mindre filer.

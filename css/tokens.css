@@ -26,9 +26,11 @@
   --text-link-sm:    clamp(1rem,    0.9120rem + 0.3756vw, 1.25rem);  /* 16 → 20 */
   --text-link-lg:    2.5rem;                                          /* 40 (mobilmeny) */
 
-  /* Radavstånd */
+  /* Radavstånd – Figma avrundar "auto" till hela pixlar, så de anges exakt här */
   --leading-heading: 1.2;
-  --leading-body: normal;
+  --leading-subheading: clamp(1.625rem, 1.1849rem + 1.8779vw, 2.875rem); /* 26 → 46 */
+  --leading-h3:         clamp(1.25rem,  1.0079rem + 1.0329vw, 1.9375rem); /* 20 → 31 */
+  --leading-body:       clamp(1.25rem,  1.1180rem + 0.5634vw, 1.625rem);  /* 20 → 26 */
   --leading-link: 1;
 
   /* Grid */

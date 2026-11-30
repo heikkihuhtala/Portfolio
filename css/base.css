@@ -38,13 +38,13 @@ h1 {
 h2 {
   font-size: var(--text-subheading);
   font-weight: 700;
-  line-height: var(--leading-body);
+  line-height: var(--leading-subheading);
 }
 
 h3 {
   font-size: var(--text-h3);
   font-weight: 500;
-  line-height: var(--leading-body);
+  line-height: var(--leading-h3);
 }
 
 /* Layout-grid: 6 kolumner på mobil, 12 på desktop */
@@ -66,6 +66,23 @@ h3 {
 :focus-visible {
   outline: 2px solid var(--color-text-primary);
   outline-offset: 4px;
+}
+
+/* Hoppa förbi navigationen – syns bara när den får tangentbordsfokus */
+.skip-link {
+  position: fixed;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 100;
+  padding: 0.5rem 1rem;
+  background-color: var(--color-text-primary);
+  color: var(--color-background);
+  font-weight: 700;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: none;
 }
 
 /* Göm visuellt men behåll för skärmläsare */
