@@ -1,12 +1,31 @@
 /* Grundtypografi och layout */
 
 body {
+  position: relative;
+  isolation: isolate;
   background-color: var(--color-background);
   color: var(--color-text-primary);
   font-family: var(--font-body);
   font-size: var(--text-body);
   font-weight: 400;
   line-height: var(--leading-body);
+}
+
+/* Kraftpapper över hela sidan: vit botten + textur med 90 % opacitet (som i Figma) */
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url("../images/paper-kraft-mobile.jpg") center / cover no-repeat;
+  opacity: 0.9;
+  pointer-events: none;
+}
+
+@media (min-width: 48em) {
+  body::before {
+    background-image: url("../images/paper-kraft.jpg");
+  }
 }
 
 h1 {

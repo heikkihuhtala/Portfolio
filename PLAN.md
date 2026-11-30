@@ -59,7 +59,19 @@ Varje steg avslutas med en commit.
 
 - [x] **0. Uppstart** – git-repo, plan, mappstruktur, `.gitignore`.
 - [x] **1. Grund** – reset, designtokens (desktop + mobil), typsnitt, grundtypografi, HTML-skelett med semantiska sektioner (`header`, `main`, `section`, `footer`).
-- [ ] **2. Bilder** – exportera från Figma: kraftpappersbakgrund, vit pappersbakgrund, rivna kanter (topp och botten), case-bilder. Optimera storlek.
+- [x] **2. Bilder** – exportera från Figma: kraftpappersbakgrund, vit pappersbakgrund, rivna kanter (topp och botten), case-bilder. Optimera storlek.
+
+  | Fil | Används till | Figma-original |
+  |---|---|---|
+  | `paper-kraft.jpg` | Sidbakgrund, desktop (90 % opacitet över vitt) | 2894×4096, 9,6 MB |
+  | `paper-kraft-mobile.jpg` | Sidbakgrund, mobil | 2785×4096, 8,9 MB |
+  | `paper-white.png` | Rivet vitt papper i navigationen; vänds 180° i Contact | 2000×293 |
+  | `case-web.png` | Case-kort (laptop) | 2048×1536 |
+  | `case-print.png` | Case-kort (trycksaker) | 2000×1344 |
+
+  De streckade avdelarna är SVG:er i Figma (streck 6px, mellanrum 6px, linje 2px på
+  desktop och 1px på mobil). De ritas med CSS i steg 5 så att strecken behåller sin
+  längd i alla skärmbredder.
 - [ ] **3. Navigation** – "Portfolio" + About/Case/Contact på desktop, "Menu" med öppen/stängd meny på mobil (CSS-only), hover-läge för länkar.
 - [ ] **4. Hero** – "Digital designer based in Gothenburg" på rivet kraftpapper.
 - [ ] **5. Avdelare + About** – streckad avdelare och textsektionen.
