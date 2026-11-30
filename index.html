@@ -95,19 +95,20 @@
       <section class="section competences" id="competences" aria-labelledby="competences-title">
         <div class="grid">
           <h2 class="section__title" id="competences-title">Competences</h2>
-          <div class="competences__group">
+          <!-- Delarna i .desktop-only döljs på mobil, där texterna är kortare i Figma -->
+          <div class="competences__group competences__group--tools">
             <h3>Tools</h3>
-            <ul>
+            <ul class="competences__list">
               <li>Figma</li>
-              <li>Adobe CC</li>
+              <li>Adobe<span class="desktop-only"> CC</span></li>
               <li>Meta Business Suite</li>
             </ul>
           </div>
-          <div class="competences__group">
+          <div class="competences__group competences__group--education">
             <h3>Education</h3>
-            <ul>
-              <li>Digital Designer (Yrgo)</li>
-              <li>Visual Communication + Change (BFA)</li>
+            <ul class="competences__list competences__list--spacer">
+              <li>Digital Designer<span class="desktop-only"> (Yrgo)</span></li>
+              <li>Visual Communication<span class="desktop-only"> + Change (BFA)</span></li>
             </ul>
           </div>
         </div>
